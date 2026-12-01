@@ -1,111 +1,113 @@
 # Coffee Hat 58
 
-**58 mm 咖啡手柄 / 粉碗防尘盖 · 为 FDM 3D 打印设计**
+**58 mm portafilter / basket dust cap · designed for FDM 3D printing**
 
-![Coffee Hat 58](renders/hero.png)
+English | [中文](README-zh.md)
 
-> 效果图使用陶土色耗材渲染；STL 本身不含颜色，米白、黑、陶土色都可以。
+![Coffee Hat 58](images/cap_image.jpg)
 
-一只低矮的粉碗盖：平顶朝下打印，不需要支撑；盖在 58 mm 粉碗上防尘，指扣一提就起。顶面是一枚凹刻的咖啡杯线稿图标，不带文字。
-文件名里的 `58` 指粉碗内径规格，不是盖子外径——盖子外径是 **69 mm**，正好坐在 70 mm 粉碗唇边上。
+> The photo shows a blue PLA print. The STL carries no color — off-white, black, or terracotta filament all work.
 
----
-
-## 设计要点
-
-- **69 mm 盖体**：坐在 70 mm 粉碗唇边上，外侧留 0.5 mm，避免和手柄粉碗的安装槽蹭边。
-- **58.1 mm 定位唇 × 2 mm 深**：插进粉碗口定位，单边留 0.2–0.3 mm 间隙，适配 58.5–58.7 mm 内径的常见粉碗；不接触粉饼。
-- **环形空腔**：定位唇内部是空的，给粉床多留 2 mm 头部空间；同时减重。
-- **一体指扣 + Ø6 挂孔**：不用另装把手，手指一勾就能掀开；也能挂在钩子上。
-- **顶部 0.5 × 45° 倒角**：遮住首层象脚，边缘有一条干净的高光线。
-- **顶面咖啡杯图标**：杯身、咖啡液面、把手、杯碟和两缕热气组成线稿，深 1.1 mm；线条宽 1.5–2.2 mm，既是咖啡主题标记，也不影响首层打印。
-- **单件、无支撑**：整件是一个封闭实体，打印方向为“顶面朝下”，首层就是成品正面。
-
-![顶部咖啡杯图标](renders/top.png)
+A low-profile basket lid: printed flat-top-down, no supports needed; it covers a 58 mm basket to keep dust out and lifts off with a finger tab. The top face holds an engraved line-art coffee cup icon, no text.
+The `58` in the file name refers to the basket bore spec, not the cap's outer diameter — the cap is **69 mm** across and sits on the 70 mm basket lip.
 
 ---
 
-## 关键尺寸
+## Design notes
 
-| 项目 | 尺寸 |
+- **69 mm body**: seats on the 70 mm basket lip with 0.5 mm clearance on the outside, so it doesn't rub against the portafilter's basket recess.
+- **58.1 mm locating spigot × 2 mm deep**: drops into the basket mouth with 0.2–0.3 mm clearance per side, fitting common baskets with 58.5–58.7 mm bores; it never touches the puck.
+- **Annular cavity**: hollow inside the spigot, giving the puck an extra 2 mm of headspace while cutting weight.
+- **Integrated finger tab + Ø6 mm hanging hole**: no separate handle — hook a finger to lift it, or hang it on a hook.
+- **0.5 × 45° top chamfer**: hides the first-layer elephant foot and leaves a clean highlight along the edge.
+- **Coffee cup icon on top**: cup body, coffee surface, handle, saucer, and two wisps of steam form a line drawing, 1.1 mm deep; line width 1.5–2.2 mm, so it reads as a coffee mark without hurting the first layer.
+- **One piece, no supports**: the part is a single closed solid; the print orientation is "top face down", so the first layer is the finished front face.
+
+![Coffee cup icon on top](renders/top.png)
+
+---
+
+## Key dimensions
+
+| Item | Dimension |
 |---|---|
-| 盖体直径 | **Ø69.0 mm** |
-| 盖体厚度 | **2.4 mm**（顶面 0.5 × 45° 倒角） |
-| 定位唇 | **Ø58.1 mm × 2.0 mm 深** |
-| 定位唇壁厚 / 内腔 | 2.0 mm / Ø54.1 mm |
-| 适配粉碗内径 | **58.5–58.7 mm**（单边间隙 0.20–0.30 mm） |
-| 适配粉碗唇边 | **Ø70 mm** 名义 |
-| 落座接触环 | Ø60.1–69.0 mm（宽 4.45 mm） |
-| 指扣 | 18 mm 宽，外伸 11.5 mm，Ø6 mm 孔 |
-| 整体外形 | **80.5 × 69.0 × 4.4 mm** |
-| 顶面图标 | 咖啡杯线稿，约 34.2 × 26.2 mm，深 1.1 mm |
-| 实体体积 / 质量 | 9.48 cm³ / 12.0 g（PETG，100% 填充） |
-| 推荐打印质量 | 约 8–9 g（3 墙，15% 填充） |
+| Body diameter | **Ø69.0 mm** |
+| Body thickness | **2.4 mm** (0.5 × 45° top chamfer) |
+| Locating spigot | **Ø58.1 mm × 2.0 mm deep** |
+| Spigot wall / cavity | 2.0 mm / Ø54.1 mm |
+| Fits basket bore | **58.5–58.7 mm** (0.20–0.30 mm per side) |
+| Fits basket lip | **Ø70 mm** nominal |
+| Seating contact ring | Ø60.1–69.0 mm (4.45 mm wide) |
+| Finger tab | 18 mm wide, extends 11.5 mm, Ø6 mm hole |
+| Overall footprint | **80.5 × 69.0 × 4.4 mm** |
+| Top icon | Line-art coffee cup, approx. 34.2 × 26.2 mm, 1.1 mm deep |
+| Solid volume / mass | 9.48 cm³ / 12.0 g (PETG, 100% infill) |
+| Recommended print mass | approx. 8–9 g (3 walls, 15% infill) |
 
-![配合剖面](renders/fit_section.png)
+![Fit section](renders/fit_section.png)
 
-> 剖面图中粉碗与咖啡床为示意，用来表达配合关系；盖体尺寸按实际模型绘制。
+> The basket and coffee bed in the section drawing are illustrative, to show how the parts fit; the cap itself is drawn at true dimensions.
 
 ---
 
-## 打印建议
+## Print recommendations
 
-**材料**：PETG 首选（耐潮、耐温、韧性好）；PLA 也完全可用，但不要放洗碗机或暴晒的车内。
+**Material**: PETG is first choice (moisture/temperature resistant, tough); PLA works fine too, but keep it out of the dishwasher or a hot car.
 
-**方向**：使用 `coffee_hat_58mm_print.stl` / `.3mf`，**顶面（有咖啡杯图标的一面）朝下贴在打印板上**。不要翻转，也不要加支撑。
+**Orientation**: use `coffee_hat_58mm_print.stl` / `.3mf` with the **top face (the icon side) down on the build plate**. Don't flip it and don't add supports.
 
-**参数（0.4 mm 喷嘴）**：
+**Settings (0.4 mm nozzle)**:
 
-| 参数 | 建议 |
+| Setting | Recommendation |
 |---|---|
-| 层高 | 0.16–0.20 mm |
-| 墙数 | 3 |
-| 顶/底层 | 4–5 层 |
-| 填充 | 15% gyroid（或 cubic） |
-| 支撑 | **关闭** |
-| 裙边/brim | 可选；PETG 大平面建议 3–5 mm brim 防翘边 |
-| 首层 | 正常压扁，平台干净；有象脚时优先调 Z 补偿，不要磨顶面 |
+| Layer height | 0.16–0.20 mm |
+| Walls | 3 |
+| Top/bottom layers | 4–5 |
+| Infill | 15% gyroid (or cubic) |
+| Supports | **Off** |
+| Brim | Optional; 3–5 mm brim helps large PETG flat faces stay flat |
+| First layer | Normal squish, clean plate; if you get elephant foot, tune Z offset rather than sanding the top face |
 
-- 45° 顶部倒角、定位唇内部 45° 小倒角、图标线条底部的桥接，都是可打印的；**不需要支撑**。
-- 有些切片器（Bambu Studio / Orca）会对空心定位环或首层图标线条提示 “floating regions”。模型已验证为**单一封闭实体**，这句话是通用提醒；在切片预览里确认没有悬空孤岛即可。
-- 图标在首层是“盲槽”形式：1.1 mm 深，最宽线条 2.2 mm，桥接很短，正常 FDM 都能印出来；如果首层桥接不好，把 `icon_depth` 降到 0.8 mm，或把层高降到 0.16 mm。
+- The 45° top chamfer, the small 45° chamfer inside the spigot, and the bridges under the icon lines all print; **no supports needed**.
+- Some slicers (Bambu Studio / Orca) may flag "floating regions" around the hollow locating ring or the first-layer icon lines. The model is verified as a **single closed solid**; that warning is generic — just confirm in the slice preview that there are no floating islands.
+- On the first layer the icon is a blind groove: 1.1 mm deep, widest line 2.2 mm, short bridges, printable on any normal FDM setup. If first-layer bridging struggles, drop `icon_depth` to 0.8 mm or layer height to 0.16 mm.
 
-![打印方向：顶面朝下](renders/print_orientation.png)
-
----
-
-## 配合与微调
-
-- 这是给 **58 mm 规格粉碗** 的盖子，不是给整个手柄的罩子；它盖住粉碗口和唇边，不包手柄。
-- 不同品牌粉碗的唇边外径/内径会有 0.2–0.5 mm 差异。打印前最好量一下：
-  - 粉碗内径（装粉那一圈）：应在 **58.5–58.7 mm**；
-  - 粉碗唇边外径：应在 **70 mm** 左右。
-- **偏紧**：先用 400 目砂纸轻磨定位唇外壁一圈，边磨边试；不要磨顶面，否则图标会变浅。
-- **偏松**：定位唇外壁贴一圈 0.1 mm 高温胶带，或在源文件里把 `plug_dia` 从 58.1 改到 58.3 重新导出。
-- 盖子只是重力落座，不锁紧；掀盖时用指扣，不要抠图标。
-- 指扣外伸 11.5 mm；如果它正好落在手柄耳朵或压杆上，旋转盖子让指扣避开即可。盖子不是密封件，防尘但不隔味。
+![Print orientation: top face down](renders/print_orientation.png)
 
 ---
 
-## 文件说明
+## Fit and fine-tuning
 
-| 文件 | 用途 |
+- This is a lid for **58 mm-class baskets**, not a cover for the whole portafilter; it covers the basket mouth and lip, not the handle.
+- Lip outer/inner diameters vary 0.2–0.5 mm between basket brands. Measure before printing:
+  - basket bore (the ring that holds coffee): should be **58.5–58.7 mm**;
+  - basket lip outer diameter: around **70 mm**.
+- **Too tight**: lightly sand the outside of the spigot with 400-grit paper, test as you go; don't sand the top face or the icon gets shallower.
+- **Too loose**: wrap the spigot with one layer of 0.1 mm high-temperature tape, or change `plug_dia` from 58.1 to 58.3 in the source and re-export.
+- The cap just sits under gravity, it doesn't lock; lift it by the tab, not by prying the icon.
+- The tab sticks out 11.5 mm; if it lands on a portafilter ear or the lever, rotate the cap so the tab clears them. It is not a seal — it keeps dust out but not odors.
+
+---
+
+## Files
+
+| File | Purpose |
 |---|---|
-| `coffee_hat_58mm_print.stl` | **推荐打印文件**，已按“顶面朝下”摆好 |
-| `coffee_hat_58mm_print.3mf` | 同上，3MF，单位 mm，单对象 |
-| `coffee_hat_58mm.stl` | 展示/装配方向（顶面朝上，定位唇朝下） |
-| `coffee_hat_58mm.glb` | 带法线的预览模型 |
-| `coffee_hat_58mm.py` | 参数化源文件（尺寸、图标比例/深度都可改） |
-| `make_diagrams.py` | 生成配合剖面图 |
-| `coffee_hat_58mm_report.txt` | 几何与打印检查报告 |
-| `coffee_hat_58mm_spec.json` | 参数与统计 |
-| `renders/` | 渲染图与配合剖面 |
+| `coffee_hat_58mm_print.stl` | **Recommended print file**, pre-posed "top face down" |
+| `coffee_hat_58mm_print.3mf` | Same as above, 3MF, units mm, single object |
+| `coffee_hat_58mm.stl` | Display/assembly pose (top face up, spigot down) |
+| `coffee_hat_58mm.glb` | Preview model with normals |
+| `coffee_hat_58mm.py` | Parametric source (dimensions, icon scale/depth) |
+| `make_diagrams.py` | Generates the fit-section diagram |
+| `coffee_hat_58mm_report.txt` | Geometry and print check report |
+| `coffee_hat_58mm_spec.json` | Parameters and statistics |
+| `renders/` | Renders and the fit section |
 
-> 直接打印请用 `_print` 结尾的文件。`coffee_hat_58mm.stl` 是“使用姿态”，在切片器里需要绕 X 轴翻 180° 才能打印。
+> For printing, use the files ending in `_print`. `coffee_hat_58mm.stl` is the "in-use" pose; rotate it 180° around X in the slicer before printing.
 
 ---
 
-## 重新生成
+## Regenerating
 
 ```bash
 python3 -m pip install trimesh shapely manifold3d mapbox_earcut matplotlib
@@ -113,35 +115,35 @@ python3 coffee_hat_58mm.py --outdir .
 python3 make_diagrams.py
 ```
 
-常用参数在 `coffee_hat_58mm.py` 顶部的 `Params` 里：
+The commonly tweaked parameters live in `Params` at the top of `coffee_hat_58mm.py`:
 
-- `plug_dia`：定位唇外径，默认 58.1；
-- `flange_dia`：盖体外径，默认 69.0；
-- `plate_thickness`：盖体厚度，默认 2.4；
-- `icon_scale`：咖啡杯图标缩放，默认 1.0（约 34.2 × 26.2 mm）；
-- `icon_depth`：图标刻深，默认 1.1 mm。
+- `plug_dia`: spigot outer diameter, default 58.1;
+- `flange_dia`: body outer diameter, default 69.0;
+- `plate_thickness`: body thickness, default 2.4;
+- `icon_scale`: coffee cup icon scale, default 1.0 (approx. 34.2 × 26.2 mm);
+- `icon_depth`: icon engraving depth, default 1.1 mm.
 
-渲染图由 `renders/scene.html`（three.js）生成；只影响展示，不影响模型。
-
----
-
-## 验证
-
-- 网格：**44,160 三角面，单一连通分量，watertight**；
-- 实体体积 9.48 cm³，PETG 100% 填充 12.0 g；
-- Bambu Studio / X1C / 0.20 mm 标准配置切片：**22 层，约 15 min，7.09 cm³ 耗材，无支撑**；
-- 结构上无 >45° 的悬空面；仅顶部 45° 倒角、定位唇 45° 小倒角和 1.1 mm 图标线条桥接；
-- 首层接触面就是最终可见顶面，因此顶面会带打印板纹理（PEI 板是细砂面，光面版是亮面）。
+Renders are produced by `renders/scene.html` (three.js); they only affect presentation, not the model.
 
 ---
 
-## 使用与安全
+## Validation
 
-- 这是**防尘盖**，不是粉碗滤片/粉饼筛，不要放进萃取水路里用。
-- FDM 层纹会藏灰尘和咖啡粉，建议定期用温水+中性洗涤剂手洗，完全晾干再用；不要用洗碗机（PLA 会变形，PETG 也可能因高温变形）。
-- 非食品接触认证件；不要长时间直接接触油脂或酸性食物。
-- 图标凹槽可用软毛刷清理；不要用尖锐工具刮。
+- Mesh: **44,160 triangles, single connected component, watertight**;
+- Solid volume 9.48 cm³; 12.0 g at 100% infill in PETG;
+- Sliced in Bambu Studio / X1C / 0.20 mm standard profile: **22 layers, approx. 15 min, 7.09 cm³ of filament, no supports**;
+- No overhangs steeper than 45°; only the 45° top chamfer, the small 45° spigot chamfer, and the 1.1 mm icon-line bridges;
+- The first-layer contact surface is the final visible top face, so the top carries the build plate texture (fine matte on PEI, glossy on smooth plates).
 
 ---
 
-*Working name: Coffee Hat 58. 非任何咖啡机/手柄品牌的官方配件；尺寸按常见 58 mm 粉碗设计，打印前请核对你的粉碗。*
+## Use and safety
+
+- This is a **dust cap**, not a basket filter or puck screen — don't put it in the extraction path.
+- FDM layer lines trap dust and coffee grounds; hand-wash regularly with warm water and mild detergent, and dry fully before use. No dishwasher (PLA deforms, and PETG can too at high heat).
+- Not certified for food contact; don't leave it in prolonged contact with oils or acidic foods.
+- Clean the icon groove with a soft brush; don't scrape it with sharp tools.
+
+---
+
+*Working name: Coffee Hat 58. Not an official accessory of any espresso machine or portafilter brand; dimensions are designed around common 58 mm baskets — check yours before printing.*
