@@ -1,8 +1,10 @@
-# Coffee Hat 58
+# Espresso Cap
 
 **58 mm 咖啡手柄 / 粉碗防尘盖 · 为 FDM 3D 打印设计**
 
 [English](README.md) | 中文
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ![Coffee Hat 58](images/cap_image.jpg)
 
@@ -23,7 +25,7 @@
 - **顶面咖啡杯图标**：杯身、咖啡液面、把手、杯碟和两缕热气组成线稿，深 1.1 mm；线条宽 1.5–2.2 mm，既是咖啡主题标记，也不影响首层打印。
 - **单件、无支撑**：整件是一个封闭实体，打印方向为“顶面朝下”，首层就是成品正面。
 
-![顶部咖啡杯图标](renders/top.png)
+![顶部咖啡杯图标](images/top.png)
 
 ---
 
@@ -44,7 +46,7 @@
 | 实体体积 / 质量 | 9.48 cm³ / 12.0 g（PETG，100% 填充） |
 | 推荐打印质量 | 约 8–9 g（3 墙，15% 填充） |
 
-![配合剖面](renders/fit_section.png)
+![配合剖面](images/fit_section.png)
 
 > 剖面图中粉碗与咖啡床为示意，用来表达配合关系；盖体尺寸按实际模型绘制。
 
@@ -72,7 +74,7 @@
 - 有些切片器（Bambu Studio / Orca）会对空心定位环或首层图标线条提示 “floating regions”。模型已验证为**单一封闭实体**，这句话是通用提醒；在切片预览里确认没有悬空孤岛即可。
 - 图标在首层是“盲槽”形式：1.1 mm 深，最宽线条 2.2 mm，桥接很短，正常 FDM 都能印出来；如果首层桥接不好，把 `icon_depth` 降到 0.8 mm，或把层高降到 0.16 mm。
 
-![打印方向：顶面朝下](renders/print_orientation.png)
+![打印方向：顶面朝下](images/print_orientation.png)
 
 ---
 
@@ -101,7 +103,8 @@
 | `make_diagrams.py` | 生成配合剖面图 |
 | `coffee_hat_58mm_report.txt` | 几何与打印检查报告 |
 | `coffee_hat_58mm_spec.json` | 参数与统计 |
-| `renders/` | 渲染图与配合剖面 |
+| `images/` | README 中使用的展示图 |
+| `renders/` | 渲染管线（`scene.html`）与本地渲染产物，已 gitignore |
 
 > 直接打印请用 `_print` 结尾的文件。`coffee_hat_58mm.stl` 是“使用姿态”，在切片器里需要绕 X 轴翻 180° 才能打印。
 
@@ -147,3 +150,11 @@ python3 make_diagrams.py
 ---
 
 *Working name: Coffee Hat 58. 非任何咖啡机/手柄品牌的官方配件；尺寸按常见 58 mm 粉碗设计，打印前请核对你的粉碗。*
+
+---
+
+## 许可证
+
+Apache License 2.0，见 [LICENSE](LICENSE)。你可以自由使用、修改、打印和再分发本设计及其文件（含商用），只需保留版权声明和许可证全文，并对修改之处作出说明。
+
+Copyright 2026 tobe.

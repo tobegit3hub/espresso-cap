@@ -1,8 +1,10 @@
-# Coffee Hat 58
+# Espresso Cap
 
 **58 mm portafilter / basket dust cap · designed for FDM 3D printing**
 
 English | [中文](README-zh.md)
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ![Coffee Hat 58](images/cap_image.jpg)
 
@@ -23,7 +25,7 @@ The `58` in the file name refers to the basket bore spec, not the cap's outer di
 - **Coffee cup icon on top**: cup body, coffee surface, handle, saucer, and two wisps of steam form a line drawing, 1.1 mm deep; line width 1.5–2.2 mm, so it reads as a coffee mark without hurting the first layer.
 - **One piece, no supports**: the part is a single closed solid; the print orientation is "top face down", so the first layer is the finished front face.
 
-![Coffee cup icon on top](renders/top.png)
+![Coffee cup icon on top](images/top.png)
 
 ---
 
@@ -44,7 +46,7 @@ The `58` in the file name refers to the basket bore spec, not the cap's outer di
 | Solid volume / mass | 9.48 cm³ / 12.0 g (PETG, 100% infill) |
 | Recommended print mass | approx. 8–9 g (3 walls, 15% infill) |
 
-![Fit section](renders/fit_section.png)
+![Fit section](images/fit_section.png)
 
 > The basket and coffee bed in the section drawing are illustrative, to show how the parts fit; the cap itself is drawn at true dimensions.
 
@@ -72,7 +74,7 @@ The `58` in the file name refers to the basket bore spec, not the cap's outer di
 - Some slicers (Bambu Studio / Orca) may flag "floating regions" around the hollow locating ring or the first-layer icon lines. The model is verified as a **single closed solid**; that warning is generic — just confirm in the slice preview that there are no floating islands.
 - On the first layer the icon is a blind groove: 1.1 mm deep, widest line 2.2 mm, short bridges, printable on any normal FDM setup. If first-layer bridging struggles, drop `icon_depth` to 0.8 mm or layer height to 0.16 mm.
 
-![Print orientation: top face down](renders/print_orientation.png)
+![Print orientation: top face down](images/print_orientation.png)
 
 ---
 
@@ -101,7 +103,8 @@ The `58` in the file name refers to the basket bore spec, not the cap's outer di
 | `make_diagrams.py` | Generates the fit-section diagram |
 | `coffee_hat_58mm_report.txt` | Geometry and print check report |
 | `coffee_hat_58mm_spec.json` | Parameters and statistics |
-| `renders/` | Renders and the fit section |
+| `images/` | Published images used in this README |
+| `renders/` | Render pipeline (`scene.html`) and local render output, gitignored |
 
 > For printing, use the files ending in `_print`. `coffee_hat_58mm.stl` is the "in-use" pose; rotate it 180° around X in the slicer before printing.
 
@@ -147,3 +150,11 @@ Renders are produced by `renders/scene.html` (three.js); they only affect presen
 ---
 
 *Working name: Coffee Hat 58. Not an official accessory of any espresso machine or portafilter brand; dimensions are designed around common 58 mm baskets — check yours before printing.*
+
+---
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE). You may use, modify, print and redistribute this design and its files, including commercially, as long as you keep the copyright notice and the license text, and state any changes you made.
+
+Copyright 2026 tobe.
